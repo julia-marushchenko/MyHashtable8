@@ -1,2 +1,2 @@
 # MyHashtable8
-Java program to store different types of object.
+Java program to store objects of different types.
